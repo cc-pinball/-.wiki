@@ -1,6 +1,6 @@
 
 *声明：作者观点不代表译者本人观点。*翻译仅用于个人学习目的，欢迎转载。**
-本篇文章是齐泽克所作的'Pandemic!:COVID-19 shakes the world'一书第一章-*WE'RE ALL IN THE SAME BOAT NOW**-（同一条船上的我们）的翻译*，后续章节将持续在迷楼里的Icarus公众号上更新。
+本篇文章是齐泽克所作的'Pandemic!:COVID-19 shakes the world'一书第一章-*WE'RE ALL IN THE SAME BOAT NOW*-（同一条船上的我们）的翻译*，后续章节将持续在迷楼里的Icarus公众号上更新。
 
 
 ---
